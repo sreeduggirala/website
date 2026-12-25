@@ -42,6 +42,28 @@ export default function Home() {
         <div className="content">Prediction Markets, Texas Hold &apos;Em, Jazz Saxophone, Surfing</div>
       </section>
 
+      {/* Research & Publications */}
+      <section className="flex flex-col md:flex-row gap-4">
+        <h2 className="section-title">Research &amp; Publications</h2>
+        <div className="content space-y-2">
+          {[
+            {
+              title:
+                "Rockets, Feathers, and Prediction Markets: Forecasting U.S. Retail Gasoline Prices with Kalshi Markets",
+              year: "2026",
+              link: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7805402",
+            },
+          ].map((paper) => (
+            <div key={paper.title} className="flex justify-between items-baseline">
+              <Link href={paper.link} className="project-link">
+                {paper.title}
+              </Link>
+              <span className="year">{paper.year}</span>
+            </div>
+          ))}
+        </div>
+      </section>
+
       {/* Articles */}
       <section className="flex flex-col md:flex-row gap-4">
         <h2 className="section-title">Articles</h2>
